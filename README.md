@@ -313,13 +313,25 @@ with clear pacing, polished visuals, and a strong sense of style.
 
 <div align="center">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github"/>
+<img
+  width="48%"
+  src="https://github-readme-stats.vercel.app/api?username=bhilchandresh&show_icons=true&hide_border=true&theme=github_dark"
+  alt="GitHub Stats"
+/>
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9&langs_count=6"/>
+<img
+  width="48%"
+  src="https://github-readme-stats.vercel.app/api/top-langs/?username=bhilchandresh&layout=compact&hide_border=true&theme=github_dark"
+  alt="Top Languages"
+/>
 
 <br/><br/>
 
-<img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&hide_border=true&background=0D1117&ring=58A6FF&fire=8B5CF6&currStreakLabel=58A6FF&sideLabels=C9D1D9&dates=8B949E"/>
+<img
+  width="90%"
+  src="https://github-readme-streak-stats.herokuapp.com/?user=bhilchandresh&hide_border=true&theme=github-dark-blue"
+  alt="GitHub Streak"
+/>
 
 </div>
 
